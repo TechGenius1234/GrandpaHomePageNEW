@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173f35">
+  <title>Ron's Home Page</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --green: #173f35;
+      --green2: #245747;
+      --cream: #f7f5ee;
+      --paper: #fffefa;
+      --ink: #202923;
+      --muted: #59645d;
+      --line: #e2e5dc;
+      --gold: #d5a84c;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--cream);
+      color: var(--ink);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 19px;
+      line-height: 1.5;
+    }
+    header {
+      background: linear-gradient(135deg, var(--green), var(--green2));
+      color: white;
+      padding: 42px 20px 38px;
+      text-align: center;
+      border-bottom: 5px solid var(--gold);
+    }
+    .welcome { font-size: 17px; font-weight: 700; letter-spacing: .08em; }
+    h1 { font-size: clamp(2.3rem, 6vw, 3.6rem); margin: 8px 0 4px; line-height: 1.1; }
+    header p { margin: 10px 0 0; font-size: 1.15rem; }
+    main { width: min(1050px, calc(100% - 32px)); margin: 30px auto 50px; }
+    .section-heading { font-size: 1.65rem; margin: 30px 0 14px; }
+    .intro { color: var(--muted); margin: 0 0 22px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 16px;
+    }
+    a.card {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      min-height: 112px;
+      padding: 20px;
+      background: var(--paper);
+      color: var(--ink);
+      border: 2px solid var(--line);
+      border-radius: 16px;
+      text-decoration: none;
+      box-shadow: 0 3px 10px rgba(25, 45, 32, .05);
+      transition: border-color .15s, transform .15s, box-shadow .15s;
+    }
+    a.card:hover, a.card:focus-visible {
+      border-color: var(--green2);
+      transform: translateY(-2px);
+      box-shadow: 0 7px 18px rgba(25, 45, 32, .1);
+      outline: 3px solid transparent;
+    }
+    .symbol {
+      width: 58px; height: 58px; flex: 0 0 58px;
+      display: grid; place-items: center;
+      background: #edf2eb; border-radius: 14px;
+      font-size: 30px;
+    }
+    .card strong { display: block; font-size: 1.18rem; line-height: 1.25; }
+    .card small { display: block; margin-top: 5px; color: var(--muted); font-size: .92rem; }
+    .note {
+      margin-top: 28px; padding: 18px 20px;
+      border-left: 5px solid var(--gold);
+      border-radius: 10px; background: #fff9e9;
+      color: #493c20;
+    }
+    footer { text-align: center; color: var(--muted); padding: 10px 20px 35px; font-size: .9rem; }
+    @media (max-width: 520px) {
+      body { font-size: 18px; }
+      header { padding: 34px 16px 30px; }
+      main { width: min(100% - 24px, 1050px); margin-top: 22px; }
+      a.card { min-height: 100px; padding: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="welcome">WELCOME TO</div>
+    <h1>Ron's Home Page</h1>
+    <p>Ho ho ho — Merry Christmas! 🎄</p>
+  </header>
+
+  <main>
+    <h2 class="section-heading">Quick Links</h2>
+    <p class="intro">Choose a button below to go where you want.</p>
+
+    <div class="grid">
+      <a class="card" href="https://www.penny-slot-machines.com/free-slots.html">
+        <span class="symbol" aria-hidden="true">🎰</span>
+        <span><strong>Free Slots</strong><small>Play free slot games</small></span>
+      </a>
+      <a class="card" href="https://www.google.com/">
+        <span class="symbol" aria-hidden="true">🔎</span>
+        <span><strong>Google</strong><small>Search the internet</small></span>
+      </a>
+      <a class="card" href="https://www.google.com/maps">
+        <span class="symbol" aria-hidden="true">🗺️</span>
+        <span><strong>Google Maps</strong><small>Find places and directions</small></span>
+      </a>
+      <a class="card" href="https://www.penticton.ca/city-hall/contact-us">
+        <span class="symbol" aria-hidden="true">🏛️</span>
+        <span><strong>City Contacts</strong><small>City of Penticton contact information</small></span>
+      </a>
+    </div>
+
+    <h2 class="section-heading">Facebook</h2>
+    <p class="intro">All the Facebook shortcuts together in one place.</p>
+    <div class="grid">
+      <a class="card" href="https://www.facebook.com/">
+        <span class="symbol" aria-hidden="true">📘</span>
+        <span><strong>Facebook Home</strong><small>Open Facebook</small></span>
+      </a>
+      <a class="card" href="https://www.facebook.com/marketplace/">
+        <span class="symbol" aria-hidden="true">🛍️</span>
+        <span><strong>Facebook Marketplace</strong><small>Buy and sell locally</small></span>
+      </a>
+      <a class="card" href="https://www.facebook.com/reel">
+        <span class="symbol" aria-hidden="true">▶️</span>
+        <span><strong>Facebook Reels</strong><small>Watch short videos</small></span>
+      </a>
+    </div>
+
+    <div class="note">
+      <strong>Tip:</strong> To come back to this page, use your browser's Back button.
+    </div>
+  </main>
+
+  <footer>Ron's Home Page</footer>
+</body>
+</html>
